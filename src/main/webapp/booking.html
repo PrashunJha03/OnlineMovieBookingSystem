@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+</head>
+<body>
+
+    <h2>Movie Ticket Booking Form</h2>
+
+    <form action="BookingServlet" method="post">
+
+        Customer Name:
+        <input type="text" name="customerName" required>
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" name="mobileNumber"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        Movie Name:
+        <select name="movieName" required>
+            <option value="">Select Movie</option>
+            <option value="Avengers">Avengers</option>
+            <option value="Avatar">Avatar</option>
+            <option value="Inception">Inception</option>
+            <option value="Interstellar">Interstellar</option>
+        </select>
+        <br><br>
+
+        Show Date:
+        <input type="date" name="showDate" required>
+        <br><br>
+
+        Show Time:
+        <select name="showTime">
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="6:00 PM">6:00 PM</option>
+            <option value="9:00 PM">9:00 PM</option>
+        </select>
+        <br><br>
+
+        Number of Tickets:
+        <input type="number" name="tickets"
+               min="1" max="10" required>
+        <br><br>
+
+        Seat Category:
+        <select name="seatCategory">
+            <option value="Silver">Silver - Rs.150</option>
+            <option value="Gold">Gold - Rs.250</option>
+            <option value="Platinum">Platinum - Rs.350</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Book Tickets">
+
+    </form>
+
+    <br>
+    <a href="viewBookings.jsp">View All Bookings</a>
+
+</body>
+</html>
