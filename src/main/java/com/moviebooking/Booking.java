@@ -1,4 +1,4 @@
-
+// POJO Class 
 package com.moviebooking;
 
 public class Booking {
