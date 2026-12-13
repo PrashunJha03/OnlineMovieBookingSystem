@@ -80,5 +80,6 @@ public class BookingServlet extends HttpServlet {
         request.getRequestDispatcher(
                 "bookingConfirmation.jsp")
                 .forward(request, response);
+                
     }
 }
